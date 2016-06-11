@@ -1,4 +1,5 @@
 **Checklist for adding values to TADST and config files**
+
 1. Create control in MainForm
 2. Setup interactive details
 3. Create corresponding properties in Profile
